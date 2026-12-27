@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "linux-desktop-01",
+  "platform": "linux",
+  "hardware": {
+    "concurrency": 8,
+    "device_memory_gb": 16
+  },
+  "screen": {
+    "mode": "native"
+  },
+  "locale": {
+    "timezone": "Asia/Ho_Chi_Minh",
+    "languages": ["vi-VN", "vi", "en-US", "en"]
+  },
+  "disable_spoofing": ["gpu", "canvas", "audio", "clientrects"]
+}

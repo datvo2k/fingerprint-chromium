@@ -1,0 +1,4 @@
+{
+  "browser": "/opt/browser/chrome",
+  "probe": "/usr/local/bin/browser-netprobe"
+}

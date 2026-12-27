@@ -1,0 +1,11 @@
+# Allowlist: the launcher build must never pick up Chromium sources or secrets.
+*
+!go.mod
+!go.sum
+!.golangci.yml
+!cmd
+!internal
+!personas
+!tests
+!docker
+**/*.conf

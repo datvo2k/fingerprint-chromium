@@ -1,0 +1,26 @@
+version: "2"
+linters:
+  default: standard
+  enable:
+    - bodyclose
+    - errorlint
+    - gosec
+    - misspell
+    - revive
+    - unconvert
+  settings:
+    gosec:
+      excludes:
+        - G115 # all conversions are of bounded or round-tripped values
+        - G204 # starting other programs is the launcher's job; no shell is involved
+        - G301 # /etc/netns and /run/custom-browser must be readable by users
+        - G304 # file paths are built from validated IDs or given by the caller
+        - G703 # same as G304
+        - G404 # math/rand only picks endpoints; seeds and IDs use crypto/rand
+  exclusions:
+    rules:
+      - path: _test\.go
+        linters: [gosec]
+formatters:
+  enable:
+    - gofmt

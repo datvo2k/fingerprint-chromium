@@ -11,3 +11,6 @@ __pycache__/
 
 # Ignore optional build / cache directory
 /build
+
+# Launcher binaries copied out of the build image
+/out
